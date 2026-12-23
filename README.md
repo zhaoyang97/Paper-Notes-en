@@ -13,14 +13,14 @@
 **Read a top-tier AI paper in 5 minutes — one repo to keep up with the latest AI progress.**
 
 - 📖 **24000+** AI · LLM · NLP · CV top-venue paper notes
-- 🏛️ Covers ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV and more
-- 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics and 62 research areas
+- 🏛️ Covers [ACL](https://en.papernotes.org/ACL2026/) · [CVPR](https://en.papernotes.org/CVPR2026/) · [ICLR](https://en.papernotes.org/ICLR2027/) · [AAAI](https://en.papernotes.org/AAAI2027/) · [NeurIPS](https://en.papernotes.org/NeurIPS2026/) · [ICCV](https://en.papernotes.org/ICCV2025/) · [ICML](https://en.papernotes.org/ICML2026/) · [ECCV](https://en.papernotes.org/ECCV2026/) and more
+- 🔬 Spans [LLM Reasoning](https://en.papernotes.org/topics/llm_reasoning/) · [VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Agent](https://en.papernotes.org/topics/llm_agent/) · [RLHF](https://en.papernotes.org/topics/llm_alignment/) · [RAG](https://en.papernotes.org/topics/information_retrieval/) · [AIGC](https://en.papernotes.org/topics/generation_multimodal/) · [Robotics](https://en.papernotes.org/topics/robotics/) · [Auto Driving](https://en.papernotes.org/topics/autonomous_driving/) and 50 research areas
 - 🔄 Continuously updated
 
 ## 🌐 Read Online
 
-- **Website**: [https://en.papernotes.org/](https://en.papernotes.org/) (Featured conferences: [CVPR 2026](https://en.papernotes.org/CVPR2026/) · [NeurIPS 2026](https://en.papernotes.org/NeurIPS2026/) · [ICLR 2026](https://en.papernotes.org/ICLR2026/))
-- **Cross-Venue Top 100 by Topic**: [https://en.papernotes.org/topics/](https://en.papernotes.org/topics/) (Featured: [LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/))
+- **Website**: [https://en.papernotes.org/](https://en.papernotes.org/)
+- **Cross-Venue Top 100 by Topic**: [https://en.papernotes.org/topics/](https://en.papernotes.org/topics/)
 
 **Sample Notes**:
 - **[NeurIPS 2026 Best Paper]** [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
